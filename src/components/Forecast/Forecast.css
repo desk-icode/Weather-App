@@ -1,0 +1,14 @@
+.forecast {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  margin-top: 40px;
+}
+
+.forecast-card {
+  min-width: 180px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
